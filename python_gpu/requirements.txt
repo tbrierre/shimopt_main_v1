@@ -1,0 +1,6 @@
+# python dependencies of python_gpu/ (tested with Python 3.10-3.11)
+# install PyTorch separately, with the CUDA build matching your GPU:
+#   https://pytorch.org/get-started/locally/
+numpy
+scipy
+h5py

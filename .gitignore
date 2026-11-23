@@ -1,0 +1,15 @@
+# outputs of the design / testing scripts
+results/*
+!results/README.md
+
+# python
+__pycache__/
+*.pyc
+
+# MATLAB
+*.asv
+*.mex*
+slprj/
+
+# OS
+.DS_Store
